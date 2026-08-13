@@ -1,0 +1,1 @@
+import Header from '../../components/Header'; import Services from '../../components/Services'; import Footer from '../../components/Footer'; import WhatsApp from '../../components/WhatsApp'; export default function Page(){return <><Header/><Services/><Footer/><WhatsApp/></>}
